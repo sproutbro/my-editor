@@ -1,0 +1,29 @@
+[data-theme="dark"] {
+    --bg: #0f1117;
+    --panel: #181c25;
+    --nav: #141821;
+    --border: rgba(255, 255, 255, 0.06);
+    --text: #e6edf3;
+    --muted: #9aa4b2;
+}
+
+[data-theme="light"] {
+    --bg: #fff;
+    --nav: #4e42f5;
+    --text: #000;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+}
+
+.modal__overlay {
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.modal__content {
+    background: var(--nav);
+    color: var(--text);
+    border-radius: 8px;
+}

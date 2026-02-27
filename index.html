@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>my-editor</title>
+  <link rel="stylesheet" href="/css/state.css">
+  <link rel="stylesheet" href="/css/theme.css">
+  <link rel="stylesheet" href="/css/layout.css">
+</head>
+
+<body data-theme="dark">
+  <div id="app">
+
+    <div class="modal">
+      <div class="modal__overlay"></div>
+      <div class="modal__content">
+        모달입니다
+        <button data-action="CLOSE">닫기</button>
+      </div>
+    </div>
+
+    <header>
+      <nav>
+        <button data-action="ERROR">ERROR</button>
+
+        <button data-action="OPEN">OPEN</button>
+        <button data-action="CLOSE">CLOSE</button>
+
+        <button data-action="INC">INC</button>
+        <button data-action="SET">SET</button>
+
+        <button data-action="HOME">HOME</button>
+        <button data-action="LOGIN">LOGIN</button>
+
+        <button data-action="SET_MENU" data-payload="home">HOME</button>
+        <button data-action="SET_MENU" data-payload="editor">EDITOR</button>
+        <button data-action="SET_MENU" data-payload="login">LOGIN</button>
+
+        <button data-action="TOGGLE_THEME">THEME</button>
+      </nav>
+    </header>
+
+    <main data-page="home">
+
+      <section class="home-page">
+        <h1>HOME</h1>
+        <div id="count">0</div>
+      </section>
+
+      <section class="login-page">
+        <h1>LOGIN</h1>
+      </section>
+
+      <section class="editor-page" data-template="hero">
+        <h1>EDITOR</h1>
+
+        <select name="SET_TEMPLATE" id="template">
+          <option value="hero">hero</option>
+          <option value="card">card</option>
+        </select>
+
+        <section class="template-hero">
+          <h2>HERO</h2>
+
+          <input type="text" name="hero-title">
+
+        </section>
+
+        <section class="template-card">
+          <h2>CARD</h2>
+
+        </section>
+
+      </section>
+    </main>
+
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>

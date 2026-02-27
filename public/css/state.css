@@ -1,0 +1,38 @@
+.modal {
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+}
+
+.modal--open {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+main[data-page="home"] .home-page {
+    display: block
+}
+
+main[data-page="login"] .login-page {
+    display: block
+}
+
+main[data-page="editor"] .editor-page {
+    display: block
+}
+
+[data-template="hero"] .template-hero {
+    display: block
+}
+
+[data-template="card"] .template-card {
+    display: block
+}
+
+.template-hero,
+.template-card,
+.editor-page,
+.home-page,
+.login-page {
+    display: none;
+}
